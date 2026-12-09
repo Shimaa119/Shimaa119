@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @Shimaa119
-- 👀 I’m interested in REDHAT Products
-- 🌱 I’m currently learning OpenShift
-- 📫To reach me, drop email to elmohandess119@gmail.com
+
 
 
 <!---
